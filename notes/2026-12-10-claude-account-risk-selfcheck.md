@@ -43,7 +43,7 @@
 
 换了三个，没用。有的能登进去，用十几分钟又被踢；有的直接卡在验证码上转圈。后来把请求抓下来一条条对，才发现不是某一条线的问题，是一堆小东西叠在一起。
 
-![换节点就像拿创可贴补漏水管](https://aka.doubaocdn.com/s/ow2U21nU5m)
+![换节点就像拿创可贴补漏水管](https://vaecncom.cloud/img/claude-guard-pipe.png)
 
 *图：换节点这件事，像拿创可贴去补漏水管——洞还在*
 
@@ -64,7 +64,7 @@
 
 这 21 项我分成五组：NET、LEAK、SYS、HW、ACC。分组不是为了好看，是因为这五组的排查顺序真的不一样——网络和泄漏先看，环境特征再看，账号行为最后自评。
 
-![五组各管一摊](https://aka.doubaocdn.com/s/9NILDtzjCo)
+![五组各管一摊](https://vaecncom.cloud/img/claude-guard-groups.png)
 
 *图：五组各管一摊，缺一组就会互相打架*
 
@@ -72,7 +72,7 @@
 
 **LEAK**：主出口正常，但真实位置漏出去了。代理只代理了 HTTP，IPv6 照样直连；DNS 解析走本地；WebRTC 把内网和公网候选地址都报上去。这三条里任意一条成立，等于主动把真实网络环境交上去了。
 
-![主出口干净不代表没漏](https://aka.doubaocdn.com/s/Wn2K9NToZ1)
+![主出口干净不代表没漏](https://vaecncom.cloud/img/claude-guard-leak.png)
 
 *图：墙挡住了正门，IPv6 / DNS / WebRTC 把侧门开着*
 
@@ -208,7 +208,7 @@ def score(items):
 
 出口国家错、机房段、WebRTC 暴露真实地址这类，扣 5 分和扣 40 分没区别——它不是扣分项，是前提不成立。
 
-![分数只是趋势](https://aka.doubaocdn.com/s/BvygBkAQw4)
+![分数只是趋势](https://vaecncom.cloud/img/claude-guard-score.png)
 
 *图：42 分不是重点，下面那三条红线才是*
 
