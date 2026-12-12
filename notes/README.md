@@ -16,6 +16,7 @@
 - [大模型流式输出说一半断了怎么续？SSE 断点续传实测（附首字延迟对比）](2026-12-04-sse-resume-ttft.md) — Last-Event-ID 续传 + 首字延迟每条 flush 1ms vs 攒 3 条 42ms
 - [10 万字文档里找一条信息，先测检索再怪模型](2026-12-10-longctx-needle-test.md) — 30 条针三种问法：检索层命中率从 97% 掉到 0%
 - [工具定义比系统提示贵 9 倍：4 个工具 704 token 怎么砍到 299](2026-12-11-tool-schema-cost.md) — 三档 schema 实测 + 按需挂载，10 轮省一半
+- [同一个长 prompt 调 5 次，开 prompt caching 到底省多少？按官方价格算一遍](2026-12-12-prompt-cache-cost.md) — cache_control 打点 + mock 核算：5 次调用总成本 0.459 倍，前缀改坏退回 0.642 倍
 
 
 ## 怎么用
