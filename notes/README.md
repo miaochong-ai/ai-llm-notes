@@ -24,3 +24,4 @@
 
 每篇文章的代码段都可以单独落地，不需要装框架。跑不通的地方先在 issue 里贴报错原文，别自己改数字。
 - [Batch API 省一半？OpenAI 与 Claude 批量接口的成本账和四个坑](2026-12-13-batch-api-half-price.md) — 官方 5 折核对 + 成本核算：10,000 条请求省一半，但换便宜模型只要 2.5%
+- [ChatGPT Plus 和 API 哪个划算？先算 20 美元能跑多少 token](2026-12-14-chatgpt-plus-vs-api-token-cost.md) — 官方单价 + 脚本实跑：20 美元约等于 2667 次 GPT-5.4 请求
