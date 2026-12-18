@@ -26,3 +26,5 @@
 - [Batch API 省一半？OpenAI 与 Claude 批量接口的成本账和四个坑](2026-12-13-batch-api-half-price.md) — 官方 5 折核对 + 成本核算：10,000 条请求省一半，但换便宜模型只要 2.5%
 - [ChatGPT Plus 和 API 哪个划算？先算 20 美元能跑多少 token](2026-12-14-chatgpt-plus-vs-api-token-cost.md) — 官方单价 + 脚本实跑：20 美元约等于 2667 次 GPT-5.4 请求
 - [RAG 检索为什么经常答不准：切分、召回、重排三个坑和一份可跑的基线](2026-12-16-rag-chunk-recall-rerank.md) — 本地脚本复现切分截断、同义词漏配与重排缺失三类问题
+
+- [提示词注入怎么防？RAG 把网页喂给大模型，24 条样本测三层防线](2026-12-18-prompt-injection-guard.md) — 24 条自建样本：规则层漏 1 条、误拦 2 条，工具权限才是兜底
