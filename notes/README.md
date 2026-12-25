@@ -33,3 +33,5 @@
 - [整份代码贴给 AI 又贵又乱：用 Python 自带的 ast 只发函数签名](2026-12-21-code-skeleton-token.md) — ast 抽签名：三个标准库文件实测压到 7.2%–13.1%，token 估算给出算法
 
 - [多模型路由实操：GPT、Claude、Gemini 按长度和成本怎么分流（附可跑的 demo）](2026-12-22-multi-model-router.md) — 价目表 + 三条规则 + 降级链：200 条请求按官方单价算，账单降 38%
+
+- [模型返回空 JSON 怎么办：JSON mode 和 function calling 到底该选哪个](2026-12-25-json-mode-vs-function-calling.md) — 官方三条硬约束 + 空串/截断/多字段三类故障的本地兜底与重试
